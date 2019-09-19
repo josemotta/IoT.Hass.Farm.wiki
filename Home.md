@@ -2,7 +2,7 @@ Welcome to the IoT.Hass.Farm wiki!
 
 The `IoT.Hass.Farm` is an architecture to inspire distributed IoT architectures based on **Raspberry Pi** hardware and **Home Assistant** (HA) software. The resultant system is based on Linux and Docker containers orchestrated as several microservices on each node. The nodes are different types of IoT devices, designed to cooperate as a single system. Although each node has its own configuration, it also shares common Home Assistant files. 
 
-A couple of questions arise when we start designing an IoT system and need to bring each node to life:
+A couple of questions arise when we start designing an IoT system and need to bring nodes to life:
 
 - How smart and fast should be the CPU for each node?
 - How does each node connect to power and communication?
