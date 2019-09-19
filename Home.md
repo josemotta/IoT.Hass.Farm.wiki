@@ -7,7 +7,7 @@ A couple of questions arise when we start designing an IoT system and need to br
 - How smart and fast should be the CPU for each node?
 - How does each node connect to power and communication?
 
-The `IoT.Hass.Farm` nodes are shown below. They have differences in CPU and connection to LAN and power.
+The `IoT.Hass.Farm` nodes are listed below, with different CPUs and connections to LAN and power. Based on the water process application, they are named `_tank`, `_super` and `_pump`.
 
 | **Node**     | **CPU**     |  **Power/LAN** | **Extra**      | **Photo**     |
 | :---             |     :---:   |    :---:       |  :---:         |  :---:        |  
